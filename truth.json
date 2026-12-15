@@ -1,0 +1,112 @@
+[
+  {
+    "id": "50284116",
+    "author": "esseph",
+    "date": "2026-10-29T03:06:14Z",
+    "text": "> Probably larger Datadog bills too. I don't think that lasts, I've seen at least 5 viable replacements now. All internal projects at major US companies.",
+    "link": "https://news.ycombinator.com/item?id=50284116",
+    "label": "buyer",
+    "my_label": "pain",
+    "my_reason": "side comment about bills, not someone looking to buy",
+    "reason": "mentions high Datadog costs and notes viable replacements, indicating readiness to switch"
+  },
+  {
+    "id": "50283925",
+    "author": "0x1F8B",
+    "date": "2026-10-29T02:37:02Z",
+    "text": "I don't disagree. Also probably more logs and more metrics since LLMs can scale instrumentation, signals and auditing far beyond what humans could ever process, which in turn, more tokens. Probably larger Datadog bills too.",
+    "link": "https://news.ycombinator.com/item?id=50283925",
+    "label": "pain",
+    "my_label": "pain",
+    "my_reason": "talks about bills growing, not looking",
+    "reason": "Mentions higher Datadog costs but doesn't indicate intent to switch"
+  },
+  {
+    "id": "50253074",
+    "author": "kaydub",
+    "date": "2026-10-27T00:15:04Z",
+    "text": "I've seen the bills at my org, I think the demand is there for now. Our claude bills are rivaling our datadog bills and might get to the size of our AWS bills. It's pretty crazy.",
+    "link": "https://news.ycombinator.com/item?id=50253074",
+    "label": "pain",
+    "my_label": "pain",
+    "my_reason": "big bills at their org, but not shopping",
+    "reason": "complains about high Datadog costs"
+  },
+  {
+    "id": "49214950",
+    "author": "jhaygood86",
+    "date": "2026-08-07T19:06:23Z",
+    "text": "There are a lot of big players in the observability platform world. DataDog comes to mind, and they are EXPENSIVE. I've seen DataDog bills that cost more than the infrastructure they are monitoring! There are some other vendors in the space to, such as Dynatrace, Elastic APM, etc.. They all share a few things in common: They are essentially either silo'ed stores locked behind some vendor system with ever increasing bills, or they require a lot of resources to operate yourself However, for your average small SaaS business not receiving millions of hits a day, that's all overkill. You just want something to view your logs, some distributed traces connected to those logs, and important system metrics. And you don't want to pay a lot of money to do it either, and even better if you can just run it on the infrastructure you already have and pay for. That's where PeachTrace comes in. It's an OpenTelemetry-native observability stack that is designed to be self-hosted. There's only a handful of components that need to be installed and set up: You need Windows or some sort of modern Linux, SQL Server 2025+ (the free Express Edition is fine, though there's data storage limits), and you need to set up 3 components: the collector that implements the OTel API that your code talks to, the API layer that the UI and your AI tools can talk to (there's an MCP connector in development as well), and a static HTML/JavaScript dashboard (built in Angular) that talks to the API. We are starting a limited beta program to work out the kinks in mass distribution of the software. Some known pain points we plan on addresing is building official Docker images, including an \"all-in-one\" image. We'd also love ideas to improve the software in other ways to make it a more useful product over all. We dogfood it ourselves already, deployed to a Fedora 44 server (no Docker), with Apache proxying the collector and API, and directly serving the dashboard UI, and a SQL Server Express database instance directly on Fedora. Claude is already a master of using it to investigate and fix bugs in our other applications and client applications we manage!",
+    "link": "https://news.ycombinator.com/item?id=49214950",
+    "label": "noise",
+    "my_label": "noise",
+    "my_reason": "selling their own tool, PeachTrace",
+    "reason": "Promotes PeachTrace as an alternative, not a direct buyer intent"
+  },
+  {
+    "id": "48910346",
+    "author": "_hyn3",
+    "date": "2026-07-14T17:37:52Z",
+    "text": "\"Meanwhile Datadog keeps billing, and morale tanks halfway through\" bottish/llmish (?), but truer words never spoken.",
+    "link": "https://news.ycombinator.com/item?id=48910346",
+    "label": "pain",
+    "my_label": "pain",
+    "my_reason": "agrees Datadog billing hurts, not looking",
+    "reason": "Complains about Datadog billing without indicating intent to switch"
+  },
+  {
+    "id": "46572342",
+    "author": "valinator",
+    "date": "2026-01-11T03:05:38Z",
+    "text": "> Two things, however, were consistently true throughout our usage. First, our Datadog bills were steep, roughly 2-3x of what we would otherwise expect to pay for equivalent telemetry storage and retention. Second, despite the richness of the platform, we rarely used Datadog for anything beyond being a reliable system of record for logs, metrics, and traces. We were paying for workflows we almost never touched. This paragraph from the article makes it clear otherwise.",
+    "link": "https://news.ycombinator.com/item?id=46572342",
+    "label": "pain",
+    "my_label": "pain",
+    "my_reason": "quotes a team overpaying 2-3x, but this person isn't buying",
+    "reason": "complains about high Datadog costs without expressing intent to switch"
+  },
+  {
+    "id": "46572338",
+    "author": "chanux",
+    "date": "2026-01-11T03:04:47Z",
+    "text": "> First, our Datadog bills were steep, roughly 2-3x of what we would otherwise expect to pay for equivalent telemetry storage and retention. The blog says they were paying(?)",
+    "link": "https://news.ycombinator.com/item?id=46572338",
+    "label": "pain",
+    "my_label": "noise",
+    "my_reason": "just asking a question about an article, no pain of their own",
+    "reason": "complains about high Datadog costs without explicit intent to switch"
+  },
+  {
+    "id": "46558282",
+    "author": "platypii",
+    "date": "2026-01-09T19:44:05Z",
+    "text": "We're willing to spend money, but I've had the \"datadog billing problem\" before where it starts reasonable and then grows to a non-trivial percent of saas budget, and then theres a scramble to refactor. Trying to get ahead of that as the LLM logs are MUCH larger that my APM logs.",
+    "link": "https://news.ycombinator.com/item?id=46558282",
+    "label": "pain",
+    "my_label": "buyer",
+    "my_reason": "willing to spend and actively choosing a tool now",
+    "reason": "complains about growing Datadog costs and seeks to avoid it, not explicitly looking to switch"
+  },
+  {
+    "id": "46271977",
+    "author": "sandeepk235",
+    "date": "2025-12-15T08:59:53Z",
+    "text": "Show HN: StreamGate \u2013 A lock-free observability proxy in Go Hey HN, I built StreamGate to solve a specific problem: our observability bills (Datadog/Splunk) were scaling linearly with traffic, mostly due to low-value \"noise\" logs (DEBUG, health checks, etc.) that we rarely queried. Existing solutions were either \"all-or-nothing\" agents or heavy Java/Enterprise pipelines. I wanted something lightweight that could sit at the network edge and act as a smart valve. The Architecture: It uses a Split-Plane design: Control Plane (Python): Handles config validation and API requests (FastAPI). Data Plane (Go): Handles the hot path. Technical Implementation Details: Instead of standard Go Channels (which I found created too much GC pressure at high throughput), I implemented a fixed-size Ring Buffer using sync/atomic primitives. Lock-Free: The hot path uses atomic pointers to swap configuration rules, so we can \"hot reload\" rules without stopping the world or acquiring a Mutex. Fail-Open: It implements a circuit breaker; if the ring buffer fills up (>80%), it degrades to pass-through mode rather than dropping logs or blocking the app. Performance: On my local machine (M2), it handles ~200k events/sec with minimal allocation. I\u2019d love critical feedback on the ring buffer implementation or the split-plane approach.",
+    "link": "https://news.ycombinator.com/item?id=46271977",
+    "label": "pain",
+    "my_label": "noise",
+    "my_reason": "Show HN, selling his own tool",
+    "reason": "complains about observability cost but not seeking a new vendor"
+  },
+  {
+    "id": "45446024",
+    "author": "dastbe",
+    "date": "2025-10-02T03:17:19Z",
+    "text": "> the last place couldn\u2019t because datadog apparently bills sidecar containers as additional hosts so using sidecar proxy would have doubled our datadog bill. that seems like the tail wagging the dog",
+    "link": "https://news.ycombinator.com/item?id=45446024",
+    "label": "pain",
+    "my_label": "pain",
+    "my_reason": "pricing blocked their plans, but about a past job",
+    "reason": "complains about Datadog cost without indicating intent to switch"
+  }
+]
